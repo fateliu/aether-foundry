@@ -1,5 +1,7 @@
 # 星核产线 · Aether Foundry
 
+**在线试玩：<https://fateliu.github.io/aether-foundry/>**
+
 网页版 2D 工业自动化产线模拟器（《异星工厂》×《戴森球计划》），**零后端、零外部素材**：
 所有美术都是 Canvas 2D 程序化绘制，所有音效都是 Web Audio 实时合成。
 
