@@ -1,0 +1,31 @@
+# 依赖与构建产物
+node_modules/
+dist/
+dist-ssr/
+
+# 无头验收脚本的临时截图输出（策划好的截图在 docs/）
+artifacts/
+
+# 本地环境
+.env
+.env.*
+!.env.example
+*.local
+
+# 编辑器 / 系统
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与缓存
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+coverage/
+*.tsbuildinfo
